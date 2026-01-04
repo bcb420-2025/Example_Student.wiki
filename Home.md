@@ -12,6 +12,6 @@ A place to put all my journal entries.
   * Put your journal in the wiki of your course repo.
   *  Make each entry its own page in the wiki.
   *  Give the page a meaningful name
-  *  On the main page of your wiki link to all your added journal pages. Feel free to organize them as you see fit but remember we will be looking through these notes so don't just put journal entry 1, journal entry 2....[See journal course preparatory material](https://bcb420-2025.github.io/General_course_prep/journal.html)  for more details and template of a journal entry.
+  *  On the main page of your wiki link to all your added journal pages. Feel free to organize them as you see fit but remember we will be looking through these notes so don't just put journal entry 1, journal entry 2....[See journal course preparatory material](https://bcb420-2026.github.io/General_course_prep/journal.html)  for more details and template of a journal entry.
   * Throughout the course there will be multiple homework assignments that require you to work through a problem that will hopefully prepare you for each assignment.  Make sure to put your notes and results from these homework assignments in your journal.
 
